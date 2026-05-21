@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+data/raw/*.csv
+data/clean/*.csv
+data/curated/*.csv
+data/curated/*.parquet
+data/curated/*.json
